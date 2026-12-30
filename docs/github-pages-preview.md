@@ -9,10 +9,9 @@ Preview нужен, чтобы показать дизайн нового сай
 - Репозиторий: `https://github.com/rzge/deco_site`
 - Адрес preview: `https://rzge.github.io/deco_site/`
 - Исходники: ветка `main`
-- Публикация: ветка `gh-pages` (Pages → Deploy from a branch)
+- Публикация: GitHub Actions, workflow `.github/workflows/deploy-preview.yml`
 - Локальная сборка: `npm run build:preview`
 - Каталог результата: `.next-preview/`
-- Шаблон автоматической сборки: `docs/github-pages-workflow.yml`
 
 ## Что отличается от production
 
@@ -31,30 +30,23 @@ Preview нужен, чтобы показать дизайн нового сай
 
 ## Публикация
 
-Сейчас GitHub Pages настроен так:
+GitHub Pages настроен на публикацию через GitHub Actions:
 
-- **Source:** Deploy from a branch
-- **Branch:** `gh-pages`
-- **Folder:** `/ (root)`
+- **Source:** GitHub Actions
+- **Workflow:** `.github/workflows/deploy-preview.yml`
+- **Ветка:** `main`
+- **Адрес:** `https://rzge.github.io/deco_site/`
 
-Репозиторий `rzge/deco_site` публичный, страница доступна по адресу `https://rzge.github.io/deco_site/`.
+Workflow запускается при каждом push в `main` и может быть запущен вручную на вкладке **Actions** → `Deploy preview to GitHub Pages` → **Run workflow**. `basePath` и адрес сайта определяются автоматически через `actions/configure-pages`.
 
 ### Обновление preview
 
-1. Выполните `npm run build:preview`.
-2. Отправьте содержимое `.next-preview` в ветку `gh-pages`.
-3. Дождитесь сборки на вкладке **Actions** (workflow `pages build and deployment`) или в **Settings → Pages**.
+1. Внесите изменения в исходники.
+2. Отправьте их в `main`.
+3. Дождитесь завершения workflow на вкладке **Actions**.
+4. Обновите `https://rzge.github.io/deco_site/`.
 
-### Автоматическая сборка (опционально)
-
-Шаблон для GitHub Actions лежит в `docs/github-pages-workflow.yml`. Чтобы перейти на автоматическую сборку:
-
-1. Скопируйте шаблон в `.github/workflows/deploy-preview.yml`.
-2. Убедитесь, что у GitHub-токена, которым вы добавляете файл, есть право `workflow`.
-3. В **Settings → Pages → Build and deployment** выберите **Source: GitHub Actions**.
-4. После push в `main` workflow будет собирать и публиковать preview.
-
-Workflow сам определяет `basePath` и `baseUrl` через `actions/configure-pages`; вручную задавать их в GitHub не нужно. Пока используется публикация из ветки `gh-pages`, этот workflow не активен.
+Перед push полезно проверить сборку локально: `npm run build:preview`.
 
 ## Локальная проверка
 

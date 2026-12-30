@@ -63,14 +63,11 @@ Preview-версия для просмотра дизайна собираетс
 
 - Репозиторий: `https://github.com/rzge/deco_site`
 - Адрес preview: `https://rzge.github.io/deco_site/`
-- Публикация: ветка `gh-pages` (Settings → Pages → Deploy from a branch → `gh-pages` / `/`)
+- Публикация: GitHub Actions, workflow `.github/workflows/deploy-preview.yml`
 - Локальная сборка: `npm run build:preview`
 - Результат сборки: `.next-preview/`
-- Шаблон автоматической сборки: `docs/github-pages-workflow.yml`
 
-Репозиторий публичный, GitHub Pages уже включён и публикует содержимое ветки `gh-pages`. Для обновления preview пересоберите его командой `npm run build:preview` и отправьте содержимое `.next-preview` в ветку `gh-pages`.
-
-Шаблон workflow для автоматической сборки через GitHub Actions лежит в `docs/github-pages-workflow.yml`. Чтобы его включить, скопируйте файл в `.github/workflows/deploy-preview.yml`; для этой операции у GitHub-токена должно быть право `workflow`.
+Репозиторий публичный, Pages публикуется через GitHub Actions. Каждый push в `main` запускает сборку и деплой; workflow также можно запустить вручную на вкладке **Actions**. `basePath` и адрес сайта workflow определяет автоматически. Локальная сборка нужна для проверки изменений перед push.
 
 В preview-режиме формы отключены (поля видны, но не отправляются), Метрика не загружается, страницы закрыты от индексации. Это именно дизайн-превью, а не production-сайт. Подробная инструкция — в [`docs/github-pages-preview.md`](docs/github-pages-preview.md).
 
