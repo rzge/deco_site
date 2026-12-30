@@ -1,0 +1,30 @@
+{
+  "name": "decobrass-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Сайт Decobrass — производство декоративных изделий из латуни и стали",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "build:preview": "node scripts/build-preview.mjs",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "nodemailer": "11.4.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "sharp": "0.35.6"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/nodemailer": "^8.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}

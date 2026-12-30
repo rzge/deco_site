@@ -1,0 +1,1272 @@
+[
+  {
+    "id": "100-almaz",
+    "article": "100",
+    "name": "Алмаз",
+    "src": "/images/ornaments/100-almaz.webp",
+    "width": 651,
+    "height": 325,
+    "alt": "Орнамент решётки «Алмаз», артикул 100",
+    "search": "100 алмаз"
+  },
+  {
+    "id": "101-alfa",
+    "article": "101",
+    "name": "Альфа",
+    "src": "/images/ornaments/101-alfa.webp",
+    "width": 650,
+    "height": 325,
+    "alt": "Орнамент решётки «Альфа», артикул 101",
+    "search": "101 альфа"
+  },
+  {
+    "id": "102-ameli",
+    "article": "102",
+    "name": "Амели",
+    "src": "/images/ornaments/102-ameli.webp",
+    "width": 651,
+    "height": 325,
+    "alt": "Орнамент решётки «Амели», артикул 102",
+    "search": "102 амели"
+  },
+  {
+    "id": "103-antik",
+    "article": "103",
+    "name": "Антик",
+    "src": "/images/ornaments/103-antik.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «Антик», артикул 103",
+    "search": "103 антик"
+  },
+  {
+    "id": "104-antika",
+    "article": "104",
+    "name": "Антика",
+    "src": "/images/ornaments/104-antika.webp",
+    "width": 650,
+    "height": 326,
+    "alt": "Орнамент решётки «Антика», артикул 104",
+    "search": "104 антика"
+  },
+  {
+    "id": "105-antikvar",
+    "article": "105",
+    "name": "Антиквар",
+    "src": "/images/ornaments/105-antikvar.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «Антиквар», артикул 105",
+    "search": "105 антиквар"
+  },
+  {
+    "id": "106-arabeska",
+    "article": "106",
+    "name": "Арабеска",
+    "src": "/images/ornaments/106-arabeska.webp",
+    "width": 651,
+    "height": 325,
+    "alt": "Орнамент решётки «Арабеска», артикул 106",
+    "search": "106 арабеска"
+  },
+  {
+    "id": "107-arabskie-zvezdy",
+    "article": "107",
+    "name": "Арабские звёзды",
+    "src": "/images/ornaments/107-arabskie-zvezdy.webp",
+    "width": 650,
+    "height": 325,
+    "alt": "Орнамент решётки «Арабские звёзды», артикул 107",
+    "search": "107 арабские звёзды"
+  },
+  {
+    "id": "108-art-deko",
+    "article": "108",
+    "name": "Арт-деко",
+    "src": "/images/ornaments/108-art-deko.webp",
+    "width": 651,
+    "height": 325,
+    "alt": "Орнамент решётки «Арт-деко», артикул 108",
+    "search": "108 арт-деко"
+  },
+  {
+    "id": "109-artemida",
+    "article": "109",
+    "name": "Артемида",
+    "src": "/images/ornaments/109-artemida.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «Артемида», артикул 109",
+    "search": "109 артемида"
+  },
+  {
+    "id": "110-barselona",
+    "article": "110",
+    "name": "Барселона",
+    "src": "/images/ornaments/110-barselona.webp",
+    "width": 650,
+    "height": 326,
+    "alt": "Орнамент решётки «Барселона», артикул 110",
+    "search": "110 барселона"
+  },
+  {
+    "id": "111-bauhaus",
+    "article": "111",
+    "name": "Баухаус",
+    "src": "/images/ornaments/111-bauhaus.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «Баухаус», артикул 111",
+    "search": "111 баухаус"
+  },
+  {
+    "id": "112-bloki",
+    "article": "112",
+    "name": "Блоки",
+    "src": "/images/ornaments/112-bloki.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «Блоки», артикул 112",
+    "search": "112 блоки"
+  },
+  {
+    "id": "113-brillianty",
+    "article": "113",
+    "name": "Бриллианты",
+    "src": "/images/ornaments/113-brillianty.webp",
+    "width": 650,
+    "height": 326,
+    "alt": "Орнамент решётки «Бриллианты», артикул 113",
+    "search": "113 бриллианты"
+  },
+  {
+    "id": "114-bruschatka",
+    "article": "114",
+    "name": "Брусчатка",
+    "src": "/images/ornaments/114-bruschatka.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «Брусчатка», артикул 114",
+    "search": "114 брусчатка"
+  },
+  {
+    "id": "115-bella",
+    "article": "115",
+    "name": "Бэлла",
+    "src": "/images/ornaments/115-bella.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «Бэлла», артикул 115",
+    "search": "115 бэлла"
+  },
+  {
+    "id": "116-veer",
+    "article": "116",
+    "name": "Веер",
+    "src": "/images/ornaments/116-veer.webp",
+    "width": 650,
+    "height": 326,
+    "alt": "Орнамент решётки «Веер», артикул 116",
+    "search": "116 веер"
+  },
+  {
+    "id": "117-versal",
+    "article": "117",
+    "name": "Версаль",
+    "src": "/images/ornaments/117-versal.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «Версаль», артикул 117",
+    "search": "117 версаль"
+  },
+  {
+    "id": "118-vindzor",
+    "article": "118",
+    "name": "Виндзор",
+    "src": "/images/ornaments/118-vindzor.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «Виндзор», артикул 118",
+    "search": "118 виндзор"
+  },
+  {
+    "id": "119-vognutye-kvadraty",
+    "article": "119",
+    "name": "Вогнутые квадраты",
+    "src": "/images/ornaments/119-vognutye-kvadraty.webp",
+    "width": 650,
+    "height": 326,
+    "alt": "Орнамент решётки «Вогнутые квадраты», артикул 119",
+    "search": "119 вогнутые квадраты"
+  },
+  {
+    "id": "120-volny-i-ogon",
+    "article": "120",
+    "name": "Волны и огонь",
+    "src": "/images/ornaments/120-volny-i-ogon.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «Волны и огонь», артикул 120",
+    "search": "120 волны и огонь"
+  },
+  {
+    "id": "121-vosmiugolnik-v-ramke",
+    "article": "121",
+    "name": "Восьмиугольник в рамке",
+    "src": "/images/ornaments/121-vosmiugolnik-v-ramke.webp",
+    "width": 651,
+    "height": 325,
+    "alt": "Орнамент решётки «Восьмиугольник в рамке», артикул 121",
+    "search": "121 восьмиугольник в рамке"
+  },
+  {
+    "id": "123-vosmiugolnik",
+    "article": "123",
+    "name": "Восьмиугольник",
+    "src": "/images/ornaments/123-vosmiugolnik.webp",
+    "width": 650,
+    "height": 325,
+    "alt": "Орнамент решётки «Восьмиугольник», артикул 123",
+    "search": "123 восьмиугольник"
+  },
+  {
+    "id": "124-garmoniya",
+    "article": "124",
+    "name": "Гармония",
+    "src": "/images/ornaments/124-garmoniya.webp",
+    "width": 651,
+    "height": 325,
+    "alt": "Орнамент решётки «Гармония», артикул 124",
+    "search": "124 гармония"
+  },
+  {
+    "id": "125-geksogramma",
+    "article": "125",
+    "name": "Гексограмма",
+    "src": "/images/ornaments/125-geksogramma.webp",
+    "width": 651,
+    "height": 325,
+    "alt": "Орнамент решётки «Гексограмма», артикул 125",
+    "search": "125 гексограмма"
+  },
+  {
+    "id": "126-girih",
+    "article": "126",
+    "name": "Гирих",
+    "src": "/images/ornaments/126-girih.webp",
+    "width": 650,
+    "height": 325,
+    "alt": "Орнамент решётки «Гирих», артикул 126",
+    "search": "126 гирих"
+  },
+  {
+    "id": "127-gotik",
+    "article": "127",
+    "name": "Готик",
+    "src": "/images/ornaments/127-gotik.webp",
+    "width": 651,
+    "height": 325,
+    "alt": "Орнамент решётки «Готик», артикул 127",
+    "search": "127 готик"
+  },
+  {
+    "id": "128-guver",
+    "article": "128",
+    "name": "Гувер",
+    "src": "/images/ornaments/128-guver.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «Гувер», артикул 128",
+    "search": "128 гувер"
+  },
+  {
+    "id": "129-damask",
+    "article": "129",
+    "name": "Дамаск",
+    "src": "/images/ornaments/129-damask.webp",
+    "width": 650,
+    "height": 326,
+    "alt": "Орнамент решётки «Дамаск», артикул 129",
+    "search": "129 дамаск"
+  },
+  {
+    "id": "130-deko",
+    "article": "130",
+    "name": "Деко",
+    "src": "/images/ornaments/130-deko.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «Деко», артикул 130",
+    "search": "130 деко"
+  },
+  {
+    "id": "131-egipet",
+    "article": "131",
+    "name": "Египет",
+    "src": "/images/ornaments/131-egipet.webp",
+    "width": 651,
+    "height": 325,
+    "alt": "Орнамент решётки «Египет», артикул 131",
+    "search": "131 египет"
+  },
+  {
+    "id": "132-zhalyuziynaya-45",
+    "article": "132",
+    "name": "Жалюзийная 45*",
+    "src": "/images/ornaments/132-zhalyuziynaya-45.webp",
+    "width": 653,
+    "height": 328,
+    "alt": "Орнамент решётки «Жалюзийная 45*», артикул 132",
+    "search": "132 жалюзийная 45*"
+  },
+  {
+    "id": "133-zhalyuziynaya-90",
+    "article": "133",
+    "name": "Жалюзийная 90*",
+    "src": "/images/ornaments/133-zhalyuziynaya-90.webp",
+    "width": 650,
+    "height": 326,
+    "alt": "Орнамент решётки «Жалюзийная 90*», артикул 133",
+    "search": "133 жалюзийная 90*"
+  },
+  {
+    "id": "134-zavitki",
+    "article": "134",
+    "name": "Завитки",
+    "src": "/images/ornaments/134-zavitki.webp",
+    "width": 650,
+    "height": 325,
+    "alt": "Орнамент решётки «Завитки», артикул 134",
+    "search": "134 завитки"
+  },
+  {
+    "id": "135-zvezdy",
+    "article": "135",
+    "name": "Звёзды",
+    "src": "/images/ornaments/135-zvezdy.webp",
+    "width": 651,
+    "height": 325,
+    "alt": "Орнамент решётки «Звёзды», артикул 135",
+    "search": "135 звёзды"
+  },
+  {
+    "id": "136-zvenya",
+    "article": "136",
+    "name": "Звенья",
+    "src": "/images/ornaments/136-zvenya.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «Звенья», артикул 136",
+    "search": "136 звенья"
+  },
+  {
+    "id": "137-zigzag",
+    "article": "137",
+    "name": "Зигзаг",
+    "src": "/images/ornaments/137-zigzag.webp",
+    "width": 650,
+    "height": 326,
+    "alt": "Орнамент решётки «Зигзаг», артикул 137",
+    "search": "137 зигзаг"
+  },
+  {
+    "id": "138-izrail",
+    "article": "138",
+    "name": "Израиль",
+    "src": "/images/ornaments/138-izrail.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «Израиль», артикул 138",
+    "search": "138 израиль"
+  },
+  {
+    "id": "139-imperial",
+    "article": "139",
+    "name": "Империал",
+    "src": "/images/ornaments/139-imperial.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «Империал», артикул 139",
+    "search": "139 империал"
+  },
+  {
+    "id": "140-iris",
+    "article": "140",
+    "name": "Ирис",
+    "src": "/images/ornaments/140-iris.webp",
+    "width": 650,
+    "height": 326,
+    "alt": "Орнамент решётки «Ирис», артикул 140",
+    "search": "140 ирис"
+  },
+  {
+    "id": "141-kadentsiya",
+    "article": "141",
+    "name": "Каденция",
+    "src": "/images/ornaments/141-kadentsiya.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «Каденция», артикул 141",
+    "search": "141 каденция"
+  },
+  {
+    "id": "142-kamni",
+    "article": "142",
+    "name": "Камни",
+    "src": "/images/ornaments/142-kamni.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «Камни», артикул 142",
+    "search": "142 камни"
+  },
+  {
+    "id": "143-kvadraty",
+    "article": "143",
+    "name": "Квадраты",
+    "src": "/images/ornaments/143-kvadraty.webp",
+    "width": 650,
+    "height": 326,
+    "alt": "Орнамент решётки «Квадраты», артикул 143",
+    "search": "143 квадраты"
+  },
+  {
+    "id": "144-kelt",
+    "article": "144",
+    "name": "Кельт",
+    "src": "/images/ornaments/144-kelt.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «Кельт», артикул 144",
+    "search": "144 кельт"
+  },
+  {
+    "id": "145-kirpichnaya-kladka",
+    "article": "145",
+    "name": "Кирпичная кладка",
+    "src": "/images/ornaments/145-kirpichnaya-kladka.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «Кирпичная кладка», артикул 145",
+    "search": "145 кирпичная кладка"
+  },
+  {
+    "id": "146-klassik",
+    "article": "146",
+    "name": "Классик",
+    "src": "/images/ornaments/146-klassik.webp",
+    "width": 650,
+    "height": 326,
+    "alt": "Орнамент решётки «Классик», артикул 146",
+    "search": "146 классик"
+  },
+  {
+    "id": "147-kolett",
+    "article": "147",
+    "name": "Колетт",
+    "src": "/images/ornaments/147-kolett.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «Колетт», артикул 147",
+    "search": "147 колетт"
+  },
+  {
+    "id": "148-koltsa",
+    "article": "148",
+    "name": "Кольца",
+    "src": "/images/ornaments/148-koltsa.webp",
+    "width": 651,
+    "height": 325,
+    "alt": "Орнамент решётки «Кольца», артикул 148",
+    "search": "148 кольца"
+  },
+  {
+    "id": "149-kolchuga",
+    "article": "149",
+    "name": "Кольчуга",
+    "src": "/images/ornaments/149-kolchuga.webp",
+    "width": 650,
+    "height": 325,
+    "alt": "Орнамент решётки «Кольчуга», артикул 149",
+    "search": "149 кольчуга"
+  },
+  {
+    "id": "150-konus",
+    "article": "150",
+    "name": "Конус",
+    "src": "/images/ornaments/150-konus.webp",
+    "width": 651,
+    "height": 325,
+    "alt": "Орнамент решётки «Конус», артикул 150",
+    "search": "150 конус"
+  },
+  {
+    "id": "151-kora",
+    "article": "151",
+    "name": "Кора",
+    "src": "/images/ornaments/151-kora.webp",
+    "width": 651,
+    "height": 325,
+    "alt": "Орнамент решётки «Кора», артикул 151",
+    "search": "151 кора"
+  },
+  {
+    "id": "152-krest",
+    "article": "152",
+    "name": "Крест",
+    "src": "/images/ornaments/152-krest.webp",
+    "width": 650,
+    "height": 325,
+    "alt": "Орнамент решётки «Крест», артикул 152",
+    "search": "152 крест"
+  },
+  {
+    "id": "153-krestotsvet",
+    "article": "153",
+    "name": "Крестоцвет",
+    "src": "/images/ornaments/153-krestotsvet.webp",
+    "width": 651,
+    "height": 325,
+    "alt": "Орнамент решётки «Крестоцвет», артикул 153",
+    "search": "153 крестоцвет"
+  },
+  {
+    "id": "154-krugi",
+    "article": "154",
+    "name": "Круги",
+    "src": "/images/ornaments/154-krugi.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «Круги», артикул 154",
+    "search": "154 круги"
+  },
+  {
+    "id": "155-krugovorot",
+    "article": "155",
+    "name": "Круговорот",
+    "src": "/images/ornaments/155-krugovorot.webp",
+    "width": 650,
+    "height": 326,
+    "alt": "Орнамент решётки «Круговорот», артикул 155",
+    "search": "155 круговорот"
+  },
+  {
+    "id": "156-kuby",
+    "article": "156",
+    "name": "Кубы",
+    "src": "/images/ornaments/156-kuby.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «Кубы», артикул 156",
+    "search": "156 кубы"
+  },
+  {
+    "id": "157-labirint",
+    "article": "157",
+    "name": "Лабиринт",
+    "src": "/images/ornaments/157-labirint.webp",
+    "width": 651,
+    "height": 325,
+    "alt": "Орнамент решётки «Лабиринт», артикул 157",
+    "search": "157 лабиринт"
+  },
+  {
+    "id": "158-lava",
+    "article": "158",
+    "name": "Лава",
+    "src": "/images/ornaments/158-lava.webp",
+    "width": 650,
+    "height": 325,
+    "alt": "Орнамент решётки «Лава», артикул 158",
+    "search": "158 лава"
+  },
+  {
+    "id": "159-lilii",
+    "article": "159",
+    "name": "Лилии",
+    "src": "/images/ornaments/159-lilii.webp",
+    "width": 651,
+    "height": 325,
+    "alt": "Орнамент решётки «Лилии», артикул 159",
+    "search": "159 лилии"
+  },
+  {
+    "id": "160-listya-duba",
+    "article": "160",
+    "name": "Листья дуба",
+    "src": "/images/ornaments/160-listya-duba.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «Листья дуба», артикул 160",
+    "search": "160 листья дуба"
+  },
+  {
+    "id": "161-mavritanskie-listya",
+    "article": "161",
+    "name": "Мавританские листья",
+    "src": "/images/ornaments/161-mavritanskie-listya.webp",
+    "width": 650,
+    "height": 326,
+    "alt": "Орнамент решётки «Мавританские листья», артикул 161",
+    "search": "161 мавританские листья"
+  },
+  {
+    "id": "162-madzhestik",
+    "article": "162",
+    "name": "Маджестик",
+    "src": "/images/ornaments/162-madzhestik.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «Маджестик», артикул 162",
+    "search": "162 маджестик"
+  },
+  {
+    "id": "163-manhetten",
+    "article": "163",
+    "name": "Манхэттен",
+    "src": "/images/ornaments/163-manhetten.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «Манхэттен», артикул 163",
+    "search": "163 манхэттен"
+  },
+  {
+    "id": "164-marrakesh",
+    "article": "164",
+    "name": "Марракеш",
+    "src": "/images/ornaments/164-marrakesh.webp",
+    "width": 650,
+    "height": 326,
+    "alt": "Орнамент решётки «Марракеш», артикул 164",
+    "search": "164 марракеш"
+  },
+  {
+    "id": "165-melhisedek",
+    "article": "165",
+    "name": "Мельхиседек",
+    "src": "/images/ornaments/165-melhisedek.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «Мельхиседек», артикул 165",
+    "search": "165 мельхиседек"
+  },
+  {
+    "id": "166-modern",
+    "article": "166",
+    "name": "Модерн",
+    "src": "/images/ornaments/166-modern.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «Модерн», артикул 166",
+    "search": "166 модерн"
+  },
+  {
+    "id": "167-muar",
+    "article": "167",
+    "name": "Муар",
+    "src": "/images/ornaments/167-muar.webp",
+    "width": 650,
+    "height": 326,
+    "alt": "Орнамент решётки «Муар», артикул 167",
+    "search": "167 муар"
+  },
+  {
+    "id": "168-nyu-gotik",
+    "article": "168",
+    "name": "Нью готик",
+    "src": "/images/ornaments/168-nyu-gotik.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «Нью готик», артикул 168",
+    "search": "168 нью готик"
+  },
+  {
+    "id": "169-nyu-rays",
+    "article": "169",
+    "name": "Нью райс",
+    "src": "/images/ornaments/169-nyu-rays.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «Нью райс», артикул 169",
+    "search": "169 нью райс"
+  },
+  {
+    "id": "170-orient",
+    "article": "170",
+    "name": "Ориент",
+    "src": "/images/ornaments/170-orient.webp",
+    "width": 650,
+    "height": 326,
+    "alt": "Орнамент решётки «Ориент», артикул 170",
+    "search": "170 ориент"
+  },
+  {
+    "id": "241-np-030",
+    "article": "241",
+    "name": "NP-030",
+    "src": "/images/ornaments/241-np-030.webp",
+    "width": 650,
+    "height": 325,
+    "alt": "Орнамент решётки «NP-030», артикул 241",
+    "search": "241 np-030"
+  },
+  {
+    "id": "242-np-031",
+    "article": "242",
+    "name": "NP-031",
+    "src": "/images/ornaments/242-np-031.webp",
+    "width": 651,
+    "height": 325,
+    "alt": "Орнамент решётки «NP-031», артикул 242",
+    "search": "242 np-031"
+  },
+  {
+    "id": "243-np-032",
+    "article": "243",
+    "name": "NP-032",
+    "src": "/images/ornaments/243-np-032.webp",
+    "width": 651,
+    "height": 325,
+    "alt": "Орнамент решётки «NP-032», артикул 243",
+    "search": "243 np-032"
+  },
+  {
+    "id": "244-np-033",
+    "article": "244",
+    "name": "NP-033",
+    "src": "/images/ornaments/244-np-033.webp",
+    "width": 650,
+    "height": 325,
+    "alt": "Орнамент решётки «NP-033», артикул 244",
+    "search": "244 np-033"
+  },
+  {
+    "id": "245-np-034",
+    "article": "245",
+    "name": "NP-034",
+    "src": "/images/ornaments/245-np-034.webp",
+    "width": 651,
+    "height": 325,
+    "alt": "Орнамент решётки «NP-034», артикул 245",
+    "search": "245 np-034"
+  },
+  {
+    "id": "246-np-035",
+    "article": "246",
+    "name": "NP-035",
+    "src": "/images/ornaments/246-np-035.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «NP-035», артикул 246",
+    "search": "246 np-035"
+  },
+  {
+    "id": "247-np-036",
+    "article": "247",
+    "name": "NP-036",
+    "src": "/images/ornaments/247-np-036.webp",
+    "width": 650,
+    "height": 326,
+    "alt": "Орнамент решётки «NP-036», артикул 247",
+    "search": "247 np-036"
+  },
+  {
+    "id": "248-np-037",
+    "article": "248",
+    "name": "NP-037",
+    "src": "/images/ornaments/248-np-037.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «NP-037», артикул 248",
+    "search": "248 np-037"
+  },
+  {
+    "id": "249-np-038",
+    "article": "249",
+    "name": "NP-038",
+    "src": "/images/ornaments/249-np-038.webp",
+    "width": 651,
+    "height": 325,
+    "alt": "Орнамент решётки «NP-038», артикул 249",
+    "search": "249 np-038"
+  },
+  {
+    "id": "250-np-039",
+    "article": "250",
+    "name": "NP-039",
+    "src": "/images/ornaments/250-np-039.webp",
+    "width": 650,
+    "height": 325,
+    "alt": "Орнамент решётки «NP-039», артикул 250",
+    "search": "250 np-039"
+  },
+  {
+    "id": "251-np-040",
+    "article": "251",
+    "name": "NP-040",
+    "src": "/images/ornaments/251-np-040.webp",
+    "width": 651,
+    "height": 325,
+    "alt": "Орнамент решётки «NP-040», артикул 251",
+    "search": "251 np-040"
+  },
+  {
+    "id": "252-np-041",
+    "article": "252",
+    "name": "NP-041",
+    "src": "/images/ornaments/252-np-041.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «NP-041», артикул 252",
+    "search": "252 np-041"
+  },
+  {
+    "id": "253-np-042",
+    "article": "253",
+    "name": "NP-042",
+    "src": "/images/ornaments/253-np-042.webp",
+    "width": 650,
+    "height": 326,
+    "alt": "Орнамент решётки «NP-042», артикул 253",
+    "search": "253 np-042"
+  },
+  {
+    "id": "254-np-043",
+    "article": "254",
+    "name": "NP-043",
+    "src": "/images/ornaments/254-np-043.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «NP-043», артикул 254",
+    "search": "254 np-043"
+  },
+  {
+    "id": "255-np-044",
+    "article": "255",
+    "name": "NP-044",
+    "src": "/images/ornaments/255-np-044.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «NP-044», артикул 255",
+    "search": "255 np-044"
+  },
+  {
+    "id": "256-np-049",
+    "article": "256",
+    "name": "NP-049",
+    "src": "/images/ornaments/256-np-049.webp",
+    "width": 650,
+    "height": 326,
+    "alt": "Орнамент решётки «NP-049», артикул 256",
+    "search": "256 np-049"
+  },
+  {
+    "id": "257-np-050",
+    "article": "257",
+    "name": "NP-050",
+    "src": "/images/ornaments/257-np-050.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «NP-050», артикул 257",
+    "search": "257 np-050"
+  },
+  {
+    "id": "258-np-051",
+    "article": "258",
+    "name": "NP-051",
+    "src": "/images/ornaments/258-np-051.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «NP-051», артикул 258",
+    "search": "258 np-051"
+  },
+  {
+    "id": "259-np-052",
+    "article": "259",
+    "name": "NP-052",
+    "src": "/images/ornaments/259-np-052.webp",
+    "width": 650,
+    "height": 326,
+    "alt": "Орнамент решётки «NP-052», артикул 259",
+    "search": "259 np-052"
+  },
+  {
+    "id": "260-np-053",
+    "article": "260",
+    "name": "NP-053",
+    "src": "/images/ornaments/260-np-053.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «NP-053», артикул 260",
+    "search": "260 np-053"
+  },
+  {
+    "id": "261-np-054",
+    "article": "261",
+    "name": "NP-054",
+    "src": "/images/ornaments/261-np-054.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «NP-054», артикул 261",
+    "search": "261 np-054"
+  },
+  {
+    "id": "262-np-055",
+    "article": "262",
+    "name": "NP-055",
+    "src": "/images/ornaments/262-np-055.webp",
+    "width": 650,
+    "height": 326,
+    "alt": "Орнамент решётки «NP-055», артикул 262",
+    "search": "262 np-055"
+  },
+  {
+    "id": "263-np-056",
+    "article": "263",
+    "name": "NP-056",
+    "src": "/images/ornaments/263-np-056.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «NP-056», артикул 263",
+    "search": "263 np-056"
+  },
+  {
+    "id": "264-np-057",
+    "article": "264",
+    "name": "NP-057",
+    "src": "/images/ornaments/264-np-057.webp",
+    "width": 651,
+    "height": 325,
+    "alt": "Орнамент решётки «NP-057», артикул 264",
+    "search": "264 np-057"
+  },
+  {
+    "id": "265-np-058",
+    "article": "265",
+    "name": "NP-058",
+    "src": "/images/ornaments/265-np-058.webp",
+    "width": 650,
+    "height": 325,
+    "alt": "Орнамент решётки «NP-058», артикул 265",
+    "search": "265 np-058"
+  },
+  {
+    "id": "266-np-059",
+    "article": "266",
+    "name": "NP-059",
+    "src": "/images/ornaments/266-np-059.webp",
+    "width": 651,
+    "height": 325,
+    "alt": "Орнамент решётки «NP-059», артикул 266",
+    "search": "266 np-059"
+  },
+  {
+    "id": "267-np-060",
+    "article": "267",
+    "name": "NP-060",
+    "src": "/images/ornaments/267-np-060.webp",
+    "width": 651,
+    "height": 325,
+    "alt": "Орнамент решётки «NP-060», артикул 267",
+    "search": "267 np-060"
+  },
+  {
+    "id": "268-np-061",
+    "article": "268",
+    "name": "NP-061",
+    "src": "/images/ornaments/268-np-061.webp",
+    "width": 650,
+    "height": 325,
+    "alt": "Орнамент решётки «NP-061», артикул 268",
+    "search": "268 np-061"
+  },
+  {
+    "id": "269-np-062",
+    "article": "269",
+    "name": "NP-062",
+    "src": "/images/ornaments/269-np-062.webp",
+    "width": 651,
+    "height": 325,
+    "alt": "Орнамент решётки «NP-062», артикул 269",
+    "search": "269 np-062"
+  },
+  {
+    "id": "270-np-063",
+    "article": "270",
+    "name": "NP-063",
+    "src": "/images/ornaments/270-np-063.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «NP-063», артикул 270",
+    "search": "270 np-063"
+  },
+  {
+    "id": "271-np-064",
+    "article": "271",
+    "name": "NP-064",
+    "src": "/images/ornaments/271-np-064.webp",
+    "width": 650,
+    "height": 326,
+    "alt": "Орнамент решётки «NP-064», артикул 271",
+    "search": "271 np-064"
+  },
+  {
+    "id": "272-np-065",
+    "article": "272",
+    "name": "NP-065",
+    "src": "/images/ornaments/272-np-065.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «NP-065», артикул 272",
+    "search": "272 np-065"
+  },
+  {
+    "id": "273-np-066",
+    "article": "273",
+    "name": "NP-066",
+    "src": "/images/ornaments/273-np-066.webp",
+    "width": 651,
+    "height": 325,
+    "alt": "Орнамент решётки «NP-066», артикул 273",
+    "search": "273 np-066"
+  },
+  {
+    "id": "274-np-067",
+    "article": "274",
+    "name": "NP-067",
+    "src": "/images/ornaments/274-np-067.webp",
+    "width": 650,
+    "height": 325,
+    "alt": "Орнамент решётки «NP-067», артикул 274",
+    "search": "274 np-067"
+  },
+  {
+    "id": "275-np-069",
+    "article": "275",
+    "name": "NP-069",
+    "src": "/images/ornaments/275-np-069.webp",
+    "width": 651,
+    "height": 325,
+    "alt": "Орнамент решётки «NP-069», артикул 275",
+    "search": "275 np-069"
+  },
+  {
+    "id": "276-np-070",
+    "article": "276",
+    "name": "NP-070",
+    "src": "/images/ornaments/276-np-070.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «NP-070», артикул 276",
+    "search": "276 np-070"
+  },
+  {
+    "id": "277-np-072",
+    "article": "277",
+    "name": "NP-072",
+    "src": "/images/ornaments/277-np-072.webp",
+    "width": 650,
+    "height": 326,
+    "alt": "Орнамент решётки «NP-072», артикул 277",
+    "search": "277 np-072"
+  },
+  {
+    "id": "278-np-073",
+    "article": "278",
+    "name": "NP-073",
+    "src": "/images/ornaments/278-np-073.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «NP-073», артикул 278",
+    "search": "278 np-073"
+  },
+  {
+    "id": "279-np-074",
+    "article": "279",
+    "name": "NP-074",
+    "src": "/images/ornaments/279-np-074.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «NP-074», артикул 279",
+    "search": "279 np-074"
+  },
+  {
+    "id": "280-np-075",
+    "article": "280",
+    "name": "NP-075",
+    "src": "/images/ornaments/280-np-075.webp",
+    "width": 650,
+    "height": 326,
+    "alt": "Орнамент решётки «NP-075», артикул 280",
+    "search": "280 np-075"
+  },
+  {
+    "id": "281-np-077",
+    "article": "281",
+    "name": "NP-077",
+    "src": "/images/ornaments/281-np-077.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «NP-077», артикул 281",
+    "search": "281 np-077"
+  },
+  {
+    "id": "282-np-078",
+    "article": "282",
+    "name": "NP-078",
+    "src": "/images/ornaments/282-np-078.webp",
+    "width": 650,
+    "height": 326,
+    "alt": "Орнамент решётки «NP-078», артикул 282",
+    "search": "282 np-078"
+  },
+  {
+    "id": "283-np-079",
+    "article": "283",
+    "name": "NP-079",
+    "src": "/images/ornaments/283-np-079.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «NP-079», артикул 283",
+    "search": "283 np-079"
+  },
+  {
+    "id": "284-np-080",
+    "article": "284",
+    "name": "NP-080",
+    "src": "/images/ornaments/284-np-080.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «NP-080», артикул 284",
+    "search": "284 np-080"
+  },
+  {
+    "id": "285-np-081",
+    "article": "285",
+    "name": "NP-081",
+    "src": "/images/ornaments/285-np-081.webp",
+    "width": 650,
+    "height": 326,
+    "alt": "Орнамент решётки «NP-081», артикул 285",
+    "search": "285 np-081"
+  },
+  {
+    "id": "286-np-082",
+    "article": "286",
+    "name": "NP-082",
+    "src": "/images/ornaments/286-np-082.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «NP-082», артикул 286",
+    "search": "286 np-082"
+  },
+  {
+    "id": "287-np-084",
+    "article": "287",
+    "name": "NP-084",
+    "src": "/images/ornaments/287-np-084.webp",
+    "width": 651,
+    "height": 325,
+    "alt": "Орнамент решётки «NP-084», артикул 287",
+    "search": "287 np-084"
+  },
+  {
+    "id": "288-np-085",
+    "article": "288",
+    "name": "NP-085",
+    "src": "/images/ornaments/288-np-085.webp",
+    "width": 650,
+    "height": 325,
+    "alt": "Орнамент решётки «NP-085», артикул 288",
+    "search": "288 np-085"
+  },
+  {
+    "id": "289-np-086",
+    "article": "289",
+    "name": "NP-086",
+    "src": "/images/ornaments/289-np-086.webp",
+    "width": 651,
+    "height": 325,
+    "alt": "Орнамент решётки «NP-086», артикул 289",
+    "search": "289 np-086"
+  },
+  {
+    "id": "290-np-087",
+    "article": "290",
+    "name": "NP-087",
+    "src": "/images/ornaments/290-np-087.webp",
+    "width": 651,
+    "height": 325,
+    "alt": "Орнамент решётки «NP-087», артикул 290",
+    "search": "290 np-087"
+  },
+  {
+    "id": "291-np-088",
+    "article": "291",
+    "name": "NP-088",
+    "src": "/images/ornaments/291-np-088.webp",
+    "width": 650,
+    "height": 325,
+    "alt": "Орнамент решётки «NP-088», артикул 291",
+    "search": "291 np-088"
+  },
+  {
+    "id": "292-np-089",
+    "article": "292",
+    "name": "NP-089",
+    "src": "/images/ornaments/292-np-089.webp",
+    "width": 651,
+    "height": 325,
+    "alt": "Орнамент решётки «NP-089», артикул 292",
+    "search": "292 np-089"
+  },
+  {
+    "id": "293-np-090",
+    "article": "293",
+    "name": "NP-090",
+    "src": "/images/ornaments/293-np-090.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «NP-090», артикул 293",
+    "search": "293 np-090"
+  },
+  {
+    "id": "294-np-091",
+    "article": "294",
+    "name": "NP-091",
+    "src": "/images/ornaments/294-np-091.webp",
+    "width": 650,
+    "height": 326,
+    "alt": "Орнамент решётки «NP-091», артикул 294",
+    "search": "294 np-091"
+  },
+  {
+    "id": "295-np-092",
+    "article": "295",
+    "name": "NP-092",
+    "src": "/images/ornaments/295-np-092.webp",
+    "width": 651,
+    "height": 326,
+    "alt": "Орнамент решётки «NP-092», артикул 295",
+    "search": "295 np-092"
+  },
+  {
+    "id": "296-np-093",
+    "article": "296",
+    "name": "NP-093",
+    "src": "/images/ornaments/296-np-093.webp",
+    "width": 651,
+    "height": 325,
+    "alt": "Орнамент решётки «NP-093», артикул 296",
+    "search": "296 np-093"
+  },
+  {
+    "id": "297-np-094",
+    "article": "297",
+    "name": "NP-094",
+    "src": "/images/ornaments/297-np-094.webp",
+    "width": 650,
+    "height": 325,
+    "alt": "Орнамент решётки «NP-094», артикул 297",
+    "search": "297 np-094"
+  }
+]

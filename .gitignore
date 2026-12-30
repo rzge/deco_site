@@ -1,0 +1,36 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# next.js
+/.next/
+/.next-preview/
+/out/
+/.preview-api-backup/
+/.preview-serve/
+/.preview-publish/
+*.zip
+
+# production
+/build
+
+# local environment files
+.env
+.env*.local
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# local lead storage (contains personal data)
+/.data/
+
+# typescript incremental cache
+*.tsbuildinfo

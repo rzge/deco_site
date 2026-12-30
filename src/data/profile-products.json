@@ -1,0 +1,146 @@
+[
+  {
+    "id": "profile-01",
+    "src": "/images/profile/profile-01.webp",
+    "width": 1600,
+    "height": 900,
+    "title": "Т-образный профиль из латуни",
+    "description": "",
+    "alt": "Т-образный профиль из латуни"
+  },
+  {
+    "id": "profile-02",
+    "src": "/images/profile/profile-02.webp",
+    "width": 1600,
+    "height": 900,
+    "title": "П-образный профиль из латуни",
+    "description": "",
+    "alt": "П-образный профиль из латуни"
+  },
+  {
+    "id": "profile-03",
+    "src": "/images/profile/profile-03.webp",
+    "width": 1600,
+    "height": 900,
+    "title": "W-образный профиль из латуни",
+    "description": "",
+    "alt": "W-образный профиль из латуни"
+  },
+  {
+    "id": "profile-04",
+    "src": "/images/profile/profile-04.webp",
+    "width": 1600,
+    "height": 900,
+    "title": "Перфорированный профиль из латуни",
+    "description": "",
+    "alt": "Перфорированный профиль из латуни"
+  },
+  {
+    "id": "profile-05",
+    "src": "/images/profile/profile-05.webp",
+    "width": 1600,
+    "height": 900,
+    "title": "Г-образный профиль из латуни",
+    "description": "",
+    "alt": "Г-образный профиль из латуни"
+  },
+  {
+    "id": "profile-06",
+    "src": "/images/profile/profile-06.webp",
+    "width": 1001,
+    "height": 751,
+    "title": "Профиль из шлифованной латуни",
+    "description": "",
+    "alt": "Профиль из шлифованной латуни"
+  },
+  {
+    "id": "profile-07",
+    "src": "/images/profile/profile-07.webp",
+    "width": 1001,
+    "height": 751,
+    "title": "Профиль из патинированной латуни",
+    "description": "",
+    "alt": "Профиль из патинированной латуни"
+  },
+  {
+    "id": "profile-08",
+    "src": "/images/profile/profile-08.webp",
+    "width": 1001,
+    "height": 751,
+    "title": "Профиль из полированной латуни",
+    "description": "",
+    "alt": "Профиль из полированной латуни"
+  },
+  {
+    "id": "profile-09",
+    "src": "/images/profile/profile-09.webp",
+    "width": 1600,
+    "height": 900,
+    "title": "Профиль из нержавеющей стали шлифованный настенный",
+    "description": "",
+    "alt": "Профиль из нержавеющей стали шлифованный настенный"
+  },
+  {
+    "id": "profile-10",
+    "src": "/images/profile/profile-10.webp",
+    "width": 1600,
+    "height": 900,
+    "title": "Профиль из нержавеющей стали шлифованный с гибом",
+    "description": "",
+    "alt": "Профиль из нержавеющей стали шлифованный с гибом"
+  },
+  {
+    "id": "profile-11",
+    "src": "/images/profile/profile-11.webp",
+    "width": 1600,
+    "height": 900,
+    "title": "Профиль из нержавеющей стали шлифованный напольный",
+    "description": "",
+    "alt": "Профиль из нержавеющей стали шлифованный напольный"
+  },
+  {
+    "id": "profile-12",
+    "src": "/images/profile/profile-12.webp",
+    "width": 1600,
+    "height": 900,
+    "title": "Профиль из нержавеющей стали П-образный напольный",
+    "description": "",
+    "alt": "Профиль из нержавеющей стали П-образный напольный"
+  },
+  {
+    "id": "profile-13",
+    "src": "/images/profile/profile-13.webp",
+    "width": 1600,
+    "height": 900,
+    "title": "Перфорированный профиль из нержавеющей стали",
+    "description": "",
+    "alt": "Перфорированный профиль из нержавеющей стали"
+  },
+  {
+    "id": "profile-14",
+    "src": "/images/profile/profile-14.webp",
+    "width": 1600,
+    "height": 900,
+    "title": "W-образный профиль из нержавеющей стали",
+    "description": "",
+    "alt": "W-образный профиль из нержавеющей стали"
+  },
+  {
+    "id": "profile-15",
+    "src": "/images/profile/profile-15.webp",
+    "width": 1600,
+    "height": 900,
+    "title": "Т-образный профиль из нержавеющей стали",
+    "description": "",
+    "alt": "Т-образный профиль из нержавеющей стали"
+  },
+  {
+    "id": "profile-16",
+    "src": "/images/profile/profile-16.webp",
+    "width": 1600,
+    "height": 900,
+    "title": "Уголок из нержавеющей стали шлифованный равносторонний",
+    "description": "",
+    "alt": "Уголок из нержавеющей стали шлифованный равносторонний"
+  }
+]
